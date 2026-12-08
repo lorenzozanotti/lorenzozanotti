@@ -24,7 +24,7 @@ I am a Data Science student at the University of Milano-Bicocca, with a bachelor
 
 ### Featured: World Cup 2026 tactical report
 
-*May – July 2026 · Football Data Scientist, in collaboration with Andrea Marinozzi (DAZN)*
+*May – July 2026 · Football Data Scientist, in collaboration with DAZN journalist Andrea Marinozzi*
 
 A data-driven analysis of all **48 nations** at the 2026 FIFA World Cup, built for Andrea Marinozzi's pre-tournament YouTube series. I built the dataset from scratch, developed the website (group pages, radar charts, head-to-head comparisons, tactical boards) and coordinated the team from data collection to editorial review.
 
